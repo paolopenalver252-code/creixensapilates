@@ -868,6 +868,28 @@ a:hover { text-decoration-color: var(--gold); }
 .radio:has(input:checked) { border-color: var(--forest); background: var(--sage-soft); }
 .radio input { accent-color: var(--forest); margin: 0; }
 
+.form-privacy {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 12px;
+  margin-top: 22px;
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--ivory);
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+.form-privacy-icon { margin-top: 1px; color: var(--forest); }
+.form-privacy-body p + p { margin-top: 8px; }
+.form-privacy-body .form-privacy-title { font-size: 0.9375rem; font-weight: 600; color: var(--charcoal); }
+.form-privacy-body .form-privacy-title + p { margin-top: 4px; }
+.form-privacy a { color: var(--forest); font-weight: 600; }
+@media (max-width: 419px) {
+  .form-privacy { gap: 10px; padding: 14px; }
+}
+
 .contact-form .btn-block { margin-top: 28px; }
 .form-status:not(:empty) {
   margin-top: 16px;

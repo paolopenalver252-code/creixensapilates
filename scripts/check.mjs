@@ -38,7 +38,10 @@ for (const page of pages) {
   // Recursos locales (href/src) existentes
   for (const [, url] of html.matchAll(/(?:href|src)="([^"#][^"]*)"/g)) {
     if (/^(https?:|tel:|mailto:|data:)/.test(url)) continue;
-    if (!(await exists(join(root, url.split('?')[0])))) fail(page, `recurso local inexistente: ${url}`);
+    const [path, hash] = url.split('?')[0].split('#');
+    if (!(await exists(join(root, path)))) { fail(page, `recurso local inexistente: ${url}`); continue; }
+    // Ancla en otra página: el ID tiene que existir en la página de destino
+    if (hash && !(await readFile(join(root, path), 'utf8')).includes(`id="${hash}"`)) fail(page, `ancla rota ${url}`);
   }
 
   // Imágenes con alt y dimensiones

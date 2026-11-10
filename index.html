@@ -28,7 +28,7 @@
   <link rel="apple-touch-icon" href="assets/img/logo-emblema.png?v=20261103">
   <link rel="preload" href="assets/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261104">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261110">
 
   <script type="application/ld+json">
   {
@@ -627,7 +627,7 @@
 
           <form class="contact-form" novalidate data-wa-form aria-labelledby="form-title" aria-describedby="form-help">
             <h3 id="form-title">Pide información</h3>
-            <p id="form-help" class="form-help">Al enviar se abre WhatsApp con tu mensaje ya escrito, dirigido al 611 55 01 83. No se envía nada hasta que lo confirmes en WhatsApp y esta web no guarda tus datos.</p>
+            <p id="form-help" class="form-help">Al enviar se abre WhatsApp con tu mensaje ya escrito, dirigido al 611 55 01 83. No se envía nada al Studio hasta que lo confirmes en WhatsApp y esta web no guarda tus datos.</p>
 
             <div class="field">
               <label for="f-nombre">Nombre</label>
@@ -665,7 +665,16 @@
 
             <div class="field">
               <label for="f-mensaje">Mensaje <span class="optional">(opcional)</span></label>
-              <textarea id="f-mensaje" name="mensaje" rows="3" maxlength="500" placeholder="Por ejemplo: nunca he hecho Pilates, ¿qué clase me recomiendas?"></textarea>
+              <textarea id="f-mensaje" name="mensaje" rows="3" maxlength="500" placeholder="Por ejemplo: nunca he hecho Pilates, ¿qué clase me recomiendas?" aria-describedby="form-privacy"></textarea>
+            </div>
+
+            <div class="form-privacy" id="form-privacy" role="note" aria-labelledby="form-privacy-title">
+              <svg class="form-privacy-icon" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="8.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 8.75v5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="10" cy="6" r="1" fill="currentColor"/></svg>
+              <div class="form-privacy-body">
+                <p class="form-privacy-title" id="form-privacy-title">Privacidad de tu consulta</p>
+                <p>Por favor, no incluyas información médica, diagnósticos, lesiones ni otros datos relacionados con tu salud en este formulario. Utilízalo únicamente para solicitar información sobre nuestras clases, servicios y disponibilidad.</p>
+                <p>Al continuar, se abrirá WhatsApp para que puedas revisar y enviar tu mensaje. Consulta nuestra <a href="legal.html#privacidad" target="_blank" rel="noopener">Política de Privacidad<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a> para conocer cómo tratamos tus datos personales.</p>
+              </div>
             </div>
 
             <button class="btn btn-primary btn-block" type="submit">Preparar mensaje de WhatsApp</button>
