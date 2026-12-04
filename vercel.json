@@ -21,14 +21,36 @@
   ],
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/",
       "has": [
         {
           "type": "host",
           "value": "creixensapilates.vercel.app"
         }
       ],
-      "destination": "https://www.creixensastudio.com/:path*",
+      "destination": "https://www.creixensastudio.com/",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "creixensapilates.vercel.app"
+        }
+      ],
+      "destination": "https://www.creixensastudio.com/",
+      "permanent": true
+    },
+    {
+      "source": "/:path+",
+      "has": [
+        {
+          "type": "host",
+          "value": "creixensapilates.vercel.app"
+        }
+      ],
+      "destination": "https://www.creixensastudio.com/:path+",
       "permanent": true
     }
   ]
