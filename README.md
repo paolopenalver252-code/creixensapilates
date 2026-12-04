@@ -1,6 +1,6 @@
 # Creixensa Pilates & Fitness Studio · demo de rediseño
 
-Propuesta **no oficial** de web para Creixensa (C/ Desiderio Escosura, 45, 50005 Zaragoza). Es un sitio estático (HTML, CSS y JS) sin dependencias ni proceso de build. La página lleva `noindex` y `robots.txt` bloquea la indexación hasta que el negocio la apruebe.
+Propuesta **no oficial** de web para Creixensa (C/ Desiderio Escosura, 45, 50005 Zaragoza). Es un sitio estático (HTML, CSS y JS) sin dependencias ni proceso de build. Está publicada en https://www.creixensastudio.com/ (las direcciones `vercel.app` redirigen ahí) (`legal.html` lleva `noindex`).
 
 ## Ejecutar
 
@@ -48,5 +48,4 @@ Requiere Node 18 o superior. No hay que instalar nada.
 - Cómo continuar después de la clase de prueba gratuita (bonos, precios de las clases).
 - Duración y formato de las demás clases de fitness (Body Tono, Body Studio, Gluteband, Coreband, HIIT, Stretching y Ritmos latinos). La descripción de Aérofit la ha facilitado la clienta.
 - Alcance y duración de las sesiones de quiromasaje, osteopatía deportiva, shiatsu y kobido, y quién las imparte.
-- Dominio definitivo. Ahora `canonical`, Open Graph, JSON-LD, `sitemap.xml` y `robots.txt` apuntan de forma provisional a `https://creixensapilates.vercel.app`: al conectar el dominio hay que sustituir esa dirección en `index.html`, `legal.html`, `sitemap.xml` y `robots.txt`, y redirigir las direcciones `vercel.app` al dominio.
 - La ficha de Google Maps sigue mostrando el barrio y un horario propio: debe revisarla la clienta.
