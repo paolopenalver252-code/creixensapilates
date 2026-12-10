@@ -5,7 +5,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const pages = ['index.html', 'legal.html'];
+const pages = ['index.html', 'legal.html', 'pilates-mat.html'];
 const errors = [];
 const fail = (page, msg) => errors.push(`${page}: ${msg}`);
 
@@ -38,7 +38,9 @@ for (const page of pages) {
   // Recursos locales (href/src) existentes
   for (const [, url] of html.matchAll(/(?:href|src)="([^"#][^"]*)"/g)) {
     if (/^(https?:|tel:|mailto:|data:)/.test(url)) continue;
-    const [path, hash] = url.split('?')[0].split('#');
+    let [path, hash] = url.split('?')[0].split('#');
+    if (path === '/' || path === '') path = 'index.html';
+    else if (!/\.[a-z0-9]+$/i.test(path)) path += '.html'; // URLs limpias, como /pilates-mat
     if (!(await exists(join(root, path)))) { fail(page, `recurso local inexistente: ${url}`); continue; }
     // Ancla en otra página: el ID tiene que existir en la página de destino
     if (hash && !(await readFile(join(root, path), 'utf8')).includes(`id="${hash}"`)) fail(page, `ancla rota ${url}`);

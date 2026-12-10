@@ -1026,3 +1026,18 @@ a:hover { text-decoration-color: var(--gold); }
 @media (max-width: 479px) {
   .legal-data > div { grid-template-columns: 1fr; }
 }
+
+/* Páginas de servicio: reutilizan la maqueta de texto de la página legal */
+.breadcrumb ol { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 28px; font-size: 0.875rem; color: var(--muted); }
+.breadcrumb li + li::before { content: "›"; margin-right: 6px; color: var(--gold-text); }
+.service-page .service-lead { font-size: 1.1875rem; color: var(--charcoal); margin-top: 18px; }
+.service-page .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.service-figure { margin: 40px 0 0; }
+.service-figure img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); }
+.service-page ol.service-steps { list-style: decimal; padding-left: 1.25rem; margin-top: 14px; color: var(--muted); }
+.service-page ol.service-steps li + li { margin-top: 8px; }
+.service-page h3 { color: var(--forest-deep); }
+.service-page a.btn-primary { color: var(--ivory); }
+.service-page a.btn-ghost { color: var(--charcoal); }
+.breadcrumb a { color: var(--forest); }
+@media (max-width: 420px) { .service-page .cta-row .btn { width: 100%; } }

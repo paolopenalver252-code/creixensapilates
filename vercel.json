@@ -52,6 +52,17 @@
       ],
       "destination": "https://creixensastudio.com/:path+",
       "permanent": true
+    },
+    {
+      "source": "/pilates-mat.html",
+      "destination": "/pilates-mat",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/pilates-mat",
+      "destination": "/pilates-mat.html"
     }
   ]
 }

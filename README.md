@@ -14,6 +14,9 @@ Requiere Node 18 o superior. No hay que instalar nada.
 ## Estructura
 
 - `index.html`: página principal (inicio, Studio, clases, horario, cómo empezar, opiniones, contacto).
+- `pilates-mat.html`: página de Pilates Mat, servida en `/pilates-mat`. **Borrador** con `noindex`, fuera del sitemap y sin enlaces desde la portada hasta que la clienta la apruebe.
+- `assets/js/analytics.js`: medición de conversiones con PostHog, apagada mientras `data-posthog-key` esté vacío.
+- `docs/seo/`: plan SEO y borradores de artículos (no se publican: `docs` está en `.vercelignore`).
 - `legal.html`: aviso legal, política de privacidad y política de cookies con los datos del titular (noindex para no exponer el NIF en buscadores).
 - `assets/css/styles.css`, `assets/js/main.js`: estilos e interacciones (menú, filtro del horario, mapa bajo demanda, formulario hacia WhatsApp, barra de contacto en móvil).
 - `assets/fonts/`: Cormorant Garamond y Figtree (Google Fonts, licencia OFL), servidas desde el propio sitio.

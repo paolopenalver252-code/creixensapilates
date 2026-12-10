@@ -26,6 +26,7 @@ createServer(async (req, res) => {
   try {
     let path = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
     if (path.endsWith('/')) path += 'index.html';
+    else if (!extname(path)) path += '.html'; // /pilates-mat → pilates-mat.html, como en vercel.json
     const file = normalize(join(root, path));
     if (!file.startsWith(root) || file.includes(`${root}\\scripts`) || file.includes(`${root}/scripts`)) {
       res.writeHead(403).end('Forbidden');

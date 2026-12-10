@@ -151,6 +151,11 @@
       a.textContent = win ? 'Volver a abrir WhatsApp' : 'Abrir WhatsApp con el mensaje';
       status.appendChild(p);
       status.appendChild(a);
+
+      // Aviso para la medición de conversiones (assets/js/analytics.js), sin datos personales
+      document.dispatchEvent(new CustomEvent('creixensa:formulario-whatsapp', {
+        detail: { primeraClase: /^Clase de prueba/.test(interes.value), ventanaAbierta: !!win }
+      }));
     });
   }
 
