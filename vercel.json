@@ -28,7 +28,7 @@
           "value": "creixensapilates.vercel.app"
         }
       ],
-      "destination": "https://www.creixensastudio.com/",
+      "destination": "https://creixensastudio.com/",
       "permanent": true
     },
     {
@@ -39,7 +39,7 @@
           "value": "creixensapilates.vercel.app"
         }
       ],
-      "destination": "https://www.creixensastudio.com/",
+      "destination": "https://creixensastudio.com/",
       "permanent": true
     },
     {
@@ -50,7 +50,7 @@
           "value": "creixensapilates.vercel.app"
         }
       ],
-      "destination": "https://www.creixensastudio.com/:path+",
+      "destination": "https://creixensastudio.com/:path+",
       "permanent": true
     }
   ]

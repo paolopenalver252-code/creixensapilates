@@ -1,6 +1,6 @@
 # Creixensa Pilates & Fitness Studio · demo de rediseño
 
-Propuesta **no oficial** de web para Creixensa (C/ Desiderio Escosura, 45, 50005 Zaragoza). Es un sitio estático (HTML, CSS y JS) sin dependencias ni proceso de build. Está publicada en https://www.creixensastudio.com/ (las direcciones `vercel.app` redirigen ahí) (`legal.html` lleva `noindex`).
+Propuesta **no oficial** de web para Creixensa (C/ Desiderio Escosura, 45, 50005 Zaragoza). Es un sitio estático (HTML, CSS y JS) sin dependencias ni proceso de build. Está publicada en https://creixensastudio.com/ sin www: las direcciones `www` y `vercel.app` redirigen ahí, y `legal.html` lleva `noindex`.
 
 ## Ejecutar
 
