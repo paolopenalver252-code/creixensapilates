@@ -26,7 +26,7 @@ Requiere Node 18 o superior. No hay que instalar nada.
 
 | Dato | Fuente |
 |---|---|
-| Horario de clases 2026–27 | Publicación de Instagram @creixensapilates del 22/09/2026 |
+| Horario de clases (trimestral) | Imagen facilitada por la clienta, recibida el 27/12/2026 |
 | Clase de prueba de Pilates gratuita, reserva por WhatsApp o DM | Publicación de Instagram del 22/09/2026 |
 | Quiromasaje | Publicación de Instagram del 10/09/2026 |
 | Entrenamientos personales, osteopatía deportiva | Biografía de Instagram |
@@ -37,7 +37,7 @@ Requiere Node 18 o superior. No hay que instalar nada.
 ## Confirmado por la clienta (29/10/2026)
 
 - La clase de prueba gratuita de Pilates sigue vigente y es la valoración inicial.
-- El horario se publica sin fechas (decisión de la clienta). Es válido hasta el 10 de diciembre de 2026: después hay que actualizarlo.
+- El horario se publica sin fechas (decisión de la clienta). Es trimestral: el actual se publicó el 27/12/2026 y hay que cambiarlo cuando la clienta envíe el siguiente.
 - No se publican referencias al barrio (decisión de la clienta).
 - No se publican precios en la web (decisión de la clienta).
 - Servicios añadidos a petición de la clienta: shiatsu y kobido.

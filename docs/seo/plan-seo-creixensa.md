@@ -101,7 +101,7 @@ Fuente de zonas y valoraciones: fichas de StudioMaps (studiomaps.app). No ha sid
 4. Embarazo y posparto: ¿son clases en grupo o sesiones individuales? ¿Desde qué semana del embarazo y a partir de cuándo tras el parto? ¿Hace falta autorización médica? ¿Cómo se adaptan los ejercicios?
 5. Entrenamiento personal: duración, dónde se hace, a quién va dirigido y cómo es la primera sesión.
 6. Masajes y terapias: duración de cada sesión y quién la imparte.
-7. **Horario nuevo** (el publicado valía hasta el 10/12/2026).
+7. ~~**Horario nuevo**~~ Recibido y publicado el 27/12/2026. Es trimestral: falta confirmar hasta qué fecha vale.
 8. ¿Autoriza mencionar la zona o el barrio? Hoy no se publica.
 9. ¿Se puede publicar algún precio o «desde X €»? Los competidores sí los muestran. Hoy no se publican, por decisión suya.
 10. Fotos nuevas en alta resolución: sala, clases de mat, fachada y entrada (las fotos de la entrada ayudan a la gente a encontrar el sitio).
@@ -214,4 +214,4 @@ PostHog **no estaba instalado**. Ya está preparado `assets/js/analytics.js`, **
 4. **Páginas por servicio:** con las respuestas de la clienta (§5), aprobar y publicar `/pilates-mat` (quitar noindex, añadirla al sitemap y enlazarla desde la portada) y preparar «Embarazo y posparto».
 5. **Artículos SEO:** revisar con la clienta los borradores del mes 1 y decidir si se monta el blog ligero.
 6. **Directorios:** StudioMaps, Bing Places, Apple Business Connect, Páginas Amarillas, QDQ, Cylex y Yelp, con nombre, dirección y teléfono idénticos. Enlace a la web en la bio de Instagram.
-7. **Horario:** publicar el horario nuevo de la clienta (el anterior venció el 10/12/2026).
+7. **Horario:** hecho el 27/12/2026. Pedir a la clienta el del trimestre siguiente cuando toque.
